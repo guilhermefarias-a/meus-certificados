@@ -115,4 +115,4 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight" && pos < visiveis.length - 1) abrir(pos + 1);
 });
 
-listar().then(l => { itens = l.map(criarItem); desenhar(); });
+listar().then(l => { itens = l.map(criarItem).sort((a, b) => a.titulo.localeCompare(b.titulo, "pt-BR", { numeric: true })); desenhar(); });
