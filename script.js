@@ -6,8 +6,9 @@ const TITULOS = {
   "82YSZERQ.jpg": "Certificado 1",
   "APSO2LUQ.jpg": "Certificado 2",
   "certificate_tmp_8a674f55-addf-4bc0-a7a0-11dc69e8c7db-2054933791_page-0001.jpg": "Certificado 3",
-  // troque "Certificado 1, 2, 3" pelos nomes dos seus cursos
+  "LWGVU0NZ.jpg": "Certificado 4",
 };
+  // troque "Certificado 1, 2, 3" pelos nomes dos seus cursos
 
 /* Plano B, caso a leitura automática do GitHub falhe (ex.: limite de acessos). */
 const MANUAL = [
